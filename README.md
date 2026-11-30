@@ -214,7 +214,7 @@ pfSense, Wazuh and Security Onion in a VPN mesh, used to practice detection and 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sarthak-kc-109a80194/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff41" /></a>
+  <a href="mailto:sarthakkc2072@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff41" /></a>
   <a href="https://blueteamlabs.online/home/user/1ee6169948db3d0001c7d7"><img src="https://img.shields.io/badge/Blue%20Team%20Labs-0d1117?style=for-the-badge&logo=shield&logoColor=00ff41" /></a>
   <a href="https://github.com/Shyena-Inc"><img src="https://img.shields.io/badge/Shyena--Inc-0d1117?style=for-the-badge&logo=github&logoColor=00ff41" /></a>
 </p>
