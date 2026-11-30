@@ -195,7 +195,7 @@ pfSense, Wazuh and Security Onion in a VPN mesh, used to practice detection and 
 ## `> ./eat_contributions.sh`
 
 <p align="center">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/sarthakkc36/sarthakkc36/output/github-snake-dark.svg" width="100%" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/sarthakkc36/sarthakkc36/output/github-snake-dark.svg?v=2" width="100%" />
 </p>
 
 ---
