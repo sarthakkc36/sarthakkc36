@@ -31,7 +31,6 @@ sarthak@kathmandu:~$ cat readme.txt
 sarthak@kathmandu:~$ whoami --verbose
 
   [+] name        : Sarthak K.C
-  [+] role        : SOC Analyst @ MSSP (banking sector clients)
   [+] location    : Kathmandu, Nepal 🇳🇵
   [+] education   : BSc IT (Cybersecurity) — Presidential Graduate School
   [+] team        : Shyena-Inc
