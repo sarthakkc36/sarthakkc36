@@ -31,9 +31,8 @@ sarthak@kathmandu:~$ cat readme.txt
 sarthak@kathmandu:~$ whoami --verbose
 
   [+] name        : Sarthak K.C
-  [+] role        : SOC Analyst @ MSSP (banking sector clients)
   [+] location    : Kathmandu, Nepal 🇳🇵
-  [+] education   : BSc IT (Cybersecurity) — Presidential Graduate School
+  [+] education   : BSc IT (Cybersecurity) — Westcliff University
   [+] team        : Shyena-Inc
   [+] mission     : detect → triage → respond → automate → repeat
 
@@ -190,21 +189,13 @@ pfSense, Wazuh and Security Onion in a VPN mesh, used to practice detection and 
   <img src="https://streak-stats.demolab.com?user=sarthakkc36&theme=dark&hide_border=true&background=0d1117&ring=00ff41&fire=00ff41&currStreakLabel=00ff41&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" />
 </p>
 
-<p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/00ff41/sarthakkc36" alt="contribution chart" />
-</p>
-
 ---
 
 <!-- ═══════════════════════════  SNAKE  ═══════════════════════════ -->
 ## `> ./eat_contributions.sh`
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sarthakkc36/sarthakkc36/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sarthakkc36/sarthakkc36/output/github-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/sarthakkc36/sarthakkc36/output/github-snake-dark.svg" />
-  </picture>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/sarthakkc36/sarthakkc36/output/github-snake-dark.svg" width="100%" />
 </p>
 
 ---
