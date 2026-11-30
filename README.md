@@ -32,7 +32,7 @@ sarthak@kathmandu:~$ whoami --verbose
 
   [+] name        : Sarthak K.C
   [+] location    : Kathmandu, Nepal 🇳🇵
-  [+] education   : BSc IT (Cybersecurity) — Westcliff University
+  [+] education   : BSc IT (Cybersecurity) — Presidential Graduate School
   [+] team        : Shyena-Inc
   [+] mission     : detect → triage → respond → automate → repeat
 
