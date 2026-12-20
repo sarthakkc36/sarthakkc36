@@ -134,15 +134,7 @@ Watches dark web sources for leaked credentials and exposed org data, then raise
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
 
-### 🐞 [BugKhoji](https://github.com/Shyena-Inc/bugkhoji-frontend)
-**Bug bounty platform**
-Connects security researchers with organizations, with separate frontend and backend repos.
-
-`bug-bounty` `fullstack`
-
-</td>
 <td width="50%" valign="top">
 
 ### 🎙️ [VoiceScribe](https://github.com/sarthakkc36/VoiceScribe)
