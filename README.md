@@ -126,7 +126,7 @@ Filters attacks and stops sensitive data from leaking out. My final year project
 
 <td width="50%" valign="top">
 
-### 🕵️ [SecYourScan](https://github.com/Shyena-Inc/secyourscan)
+### 🕵️ [SecYourScan](https://secyourscan.shyenasec.com)
 **Dark Web Monitoring**
 Watches dark web sources for leaked credentials and exposed org data, then raises alerts.
 
@@ -137,7 +137,7 @@ Watches dark web sources for leaked credentials and exposed org data, then raise
 <tr>
 <td width="50%" valign="top">
 
-### 📊 [SecYourFlow](https://github.com/Shyena-Inc/secyourflow)
+### 📊 [SecYourFlow](https://secyourflow.shyenasec.com)
 **Security Posture Management Platform**
 Brings scanner results, CVE feeds and compliance frameworks together to show which risks to fix first.
 
