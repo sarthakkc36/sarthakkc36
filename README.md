@@ -137,7 +137,7 @@ Watches dark web sources for leaked credentials and exposed org data, then raise
 <tr>
 <td width="50%" valign="top">
 
-### 📊 [SecYourFlow](https://github.com/lynxx-st/secyourflow)
+### 📊 [SecYourFlow](https://github.com/Shyena-Inc/secyourflow)
 **Security Posture Management Platform**
 Brings scanner results, CVE feeds and compliance frameworks together to show which risks to fix first.
 
