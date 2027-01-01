@@ -123,6 +123,7 @@ Filters attacks and stops sensitive data from leaking out. My final year project
 `security` `waf` `dlp`
 
 </td>
+
 <td width="50%" valign="top">
 
 ### 🕵️ [SecYourScan](https://github.com/Shyena-Inc/secyourscan)
@@ -134,7 +135,27 @@ Watches dark web sources for leaked credentials and exposed org data, then raise
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
 
+### 📊 [SecYourFlow](https://github.com/lynxx-st/secyourflow)
+**Security Posture Management Platform**
+Brings scanner results, CVE feeds and compliance frameworks together to show which risks to fix first.
+
+`vuln-management` `risk-scoring` `compliance`
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🚩 [FlagForge](https://github.com/FlagForgeCTF/flagForge)
+**Capture The Flag Platform**
+Hosts CTF challenges with flag submission, a live leaderboard, badges and player profiles.
+
+`ctf` `nextjs` `mongodb`
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎙️ [VoiceScribe](https://github.com/sarthakkc36/VoiceScribe)
@@ -144,8 +165,7 @@ Turns voice into clean, usable text.
 `ai` `speech`
 
 </td>
-</tr>
-<tr>
+
 <td width="50%" valign="top">
 
 ### 🔌 [Smart-Socket](https://github.com/sarthakkc36/Smart-Socket)
@@ -155,7 +175,9 @@ A connected socket you can control and monitor remotely.
 `iot` `esp32`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### 🧪 Home SOC Lab
 **Proxmox-based blue team range**
